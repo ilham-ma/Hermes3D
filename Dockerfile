@@ -42,4 +42,4 @@ COPY --from=builder /app/next.config.ts ./next.config.ts
 
 EXPOSE 3000
 
-CMD ["node", "server/index.js"]
+CMD ["sh", "-c", "node server/hermes-gateway-adapter.js & exec node server/index.js"]
